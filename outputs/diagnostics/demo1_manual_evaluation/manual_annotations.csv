@@ -1,0 +1,28 @@
+﻿manual_event_id,manual_shot_label,manual_direction,manual_player,approx_timestamp,manual_frame_interval,shot_outcome,point_winner,visual_alignment_confidence,notes
+1,Serve,Not specified,Upper / far-court player,2.533,71-83,,,medium,"visual estimate; initial serve, verify exact contact"
+2,Cross toss,Cross,Lower / camera-facing player,3.667,105-117,,,high,visual estimate; candidate hit and near-side swing coincide
+3,Straight drop,Straight,Upper / far-court player,4.467,129-141,,,medium,visual estimate; player/court side inferred from frame sequence
+4,Straight keep,Straight,Lower / camera-facing player,5.433,158-170,,,high,visual estimate; candidate hit and near-side swing coincide
+5,Straight keep,Straight,Upper / far-court player,6.333,185-197,,,medium,visual estimate; interval has insufficient shuttle continuity
+6,Straight lift,Straight,Lower / camera-facing player (visual; review),7.867,231-243,,,manual_review,near-side player appears to swing; cached candidate attributes hit to upper player
+7,Cross slice drop,Cross,Upper / far-court player,8.633,254-266,,,medium,"visual estimate; candidate contact is plausible, review player/contact"
+8,Straight keep,Straight,Lower / camera-facing player,9.533,281-293,,,medium_merged,visual estimate; I08 also spans a second manual stroke
+9,Straight lift,Straight,Needs manual review,10.500,308-324,,,manual_review,visible inside I08; no separate cached hit boundary; likely merged with neighboring shot interval
+10,Cross drop,Cross,Lower / camera-facing player,11.800,349-361,,,high,visual estimate; strong temporal and visible-swing alignment
+11,Cross toss,Cross,Upper / far-court player,12.600,373-385,,,medium,visual estimate; interval omitted for a shuttle observation gap
+12,Straight drop,Straight,Lower / camera-facing player,13.533,401-413,,,high,visual estimate; strong temporal and visible-swing alignment
+13,Cross keep,Cross,Upper / far-court player,14.933,443-455,,,medium,visual estimate; hitter inferred from visible court position
+14,Straight lift,Straight,Lower / camera-facing player,15.933,473-485,,,high,visual estimate; strong temporal and visible-swing alignment
+15,Cross toss,Cross,Upper / far-court player,16.800,499-511,,,medium,visual estimate; player inferred from visible court position
+16,Straight drop,Straight,Lower / camera-facing player,17.833,530-542,,,high_merged,visual estimate; I15 spans an additional manual event
+17,Straight high lift,Straight,Needs manual review,19.000,563-579,,,manual_review,visible within long I15; no separate cached hit boundary; type-to-BST category unresolved
+18,Cross drop,Cross,Lower / camera-facing player,20.267,603-615,,,high,visual estimate; strong temporal and visible-swing alignment
+19,Straight keep,Straight,Upper / far-court player,21.333,635-647,,,medium,visual estimate; interval omitted for a shuttle observation gap
+20,Straight high lift,Straight,Lower / camera-facing player (visual; review),23.333,695-707,,,manual_review,near-side swing appears in sampled frames; cached candidate attributes hit to upper player; high-lift mapping unresolved
+21,Straight toss,Straight,Upper / far-court player,24.667,735-747,,,medium,visual estimate; toss terminology is not mapped to a BST category
+22,Straight toss,Straight,Lower / camera-facing player,25.867,771-783,,,medium,visual estimate; toss terminology is not mapped to a BST category
+23,Cross toss,Cross,Upper / far-court player,26.933,803-815,,,medium,visual estimate; toss terminology is not mapped to a BST category
+24,Straight toss,Straight,Lower / camera-facing player,28.000,835-847,,,medium_merged,visual estimate; I22 spans additional manual strokes; toss terminology unmapped
+25,Straight drop,Straight,Needs manual review,29.000,863-879,,,manual_review,visible within long I22; no separate cached hit boundary
+26,Straight lift,Straight,Needs manual review,29.800,887-903,,,manual_review,visible within long I22; no separate cached hit boundary; lift assignment needs review
+27,Toss,Not specified,Camera-facing / lower-court player (user-provided),30.333,903-919,Out,Yes,medium,"user reports shot went out and won the point; H23 is a terminal candidate boundary, with no following BST interval"

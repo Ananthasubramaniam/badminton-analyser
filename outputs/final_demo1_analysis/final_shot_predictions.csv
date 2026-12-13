@@ -1,0 +1,23 @@
+index,timestamp_sec,hitter,category,fine_class_index,fine_label_display,fine_class_probability,category_probability,classification_status,source,note
+1,2.533,upper,Unknown,34,Unknown,0.334522,0.334522,model_unknown,bst,
+2,3.667,lower,Net shot,1,Top - Return net,0.320275,0.461034,bst_prediction,bst,
+3,4.467,upper,Unknown,34,Unknown,0.269615,0.269615,model_unknown,bst,
+4,5.433,lower,Unknown,34,Unknown,0.467207,0.467207,model_unknown,bst,
+5,6.333,upper,Insufficient data,,,,,insufficient_data,insufficient_data,Shuttle observation gap of 4 frames; BST interval omitted because the trajectory is discontinuous.
+6,7.867,upper,Unknown,34,Unknown,0.330852,0.330852,model_unknown,bst,
+7,8.633,upper,Unknown,34,Unknown,0.707125,0.707125,model_unknown,bst,
+8,9.533,lower,Clear,6,Top - Clear,0.675197,0.678151,bst_prediction,bst,
+9,11.8,lower,Net shot,1,Top - Return net,0.195611,0.379929,bst_prediction,bst,
+10,12.6,upper,Insufficient data,,,,,insufficient_data,insufficient_data,Shuttle observation gap of 3 frames; BST interval omitted because the trajectory is discontinuous.
+11,13.533,lower,Unknown,34,Unknown,0.290464,0.290464,model_unknown,bst,
+12,14.933,upper,Smash,19,Bottom - Smash,0.488246,0.584766,bst_prediction,bst,
+13,15.933,lower,Net shot,18,Bottom - Return net,0.253746,0.469733,bst_prediction,bst,
+14,16.8,upper,Unknown,34,Unknown,0.886873,0.886873,model_unknown,bst,
+15,17.833,lower,Clear,6,Top - Clear,0.328554,0.360263,bst_prediction,bst,
+16,20.267,lower,Net shot,18,Bottom - Return net,0.193697,0.376894,bst_prediction,bst,
+17,21.333,upper,Insufficient data,,,,,insufficient_data,insufficient_data,Shuttle observation gap of 12 frames; BST interval omitted because the trajectory is discontinuous.
+18,23.333,upper,Unknown,34,Unknown,0.702927,0.702927,model_unknown,bst,
+19,24.667,upper,Smash,19,Bottom - Smash,0.296654,0.429946,bst_prediction,bst,
+20,25.867,lower,Unknown,34,Unknown,0.337129,0.337129,model_unknown,bst,
+21,26.933,upper,Smash,19,Bottom - Smash,0.189051,0.31659,bst_prediction,bst,
+22,28.0,lower,Smash,2,Top - Smash,0.27416,0.397308,bst_prediction,bst,

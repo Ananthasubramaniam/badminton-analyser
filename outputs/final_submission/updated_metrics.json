@@ -1,0 +1,248 @@
+{
+  "video": "demo1.mp4",
+  "source_cache": "outputs/cache/882c107f645d282a",
+  "manual_event_count": 27,
+  "candidate_hit_event_count": 23,
+  "bst_interval_count": 22,
+  "bst_prediction_count": 19,
+  "unknown_prediction_count": 9,
+  "insufficient_data_interval_count": 3,
+  "alignment_method": "Visual contact-sheet inspection at 0.25s sampling. Approximate times and frame windows are estimates, not frame-accurate ground-truth annotations. Existing candidate events were matched by time, visible stroke action and player where possible; intervals were not assigned merely by ordinal number.",
+  "provisional_event_alignment": {
+    "manual_events_with_plausible_candidate_boundary": 23,
+    "manual_events_without_distinct_candidate_boundary": [
+      9,
+      17,
+      25,
+      26
+    ],
+    "terminal_candidate_boundary_without_following_interval": {
+      "manual_event": 27,
+      "candidate": "H23",
+      "frame": 911,
+      "timestamp_sec": 30.333
+    },
+    "candidate_events_confidently_false": 0,
+    "candidate_events_requiring_review": [
+      6,
+      20
+    ],
+    "manual_events_requiring_review": [
+      6,
+      7,
+      9,
+      17,
+      20,
+      25,
+      26,
+      27
+    ],
+    "merged_intervals": {
+      "I08": [
+        8,
+        9
+      ],
+      "I15": [
+        16,
+        17
+      ],
+      "I22": [
+        24,
+        25,
+        26
+      ]
+    },
+    "interpretation": "Tentative visual correspondence; precise manual timestamps were not supplied. No false candidate is called confirmed from sparse visual sampling. Listed shots are enclosed by interval boundaries; the ending manual shot number is the next candidate boundary where present."
+  },
+  "classification_label_policy": {
+    "Drop": "Compatible with manual Straight/Cross drop and Cross slice drop at BST category level. Direction is not represented by the BST category.",
+    "Lift": "Compatible only with manual Straight lift; high lift is left unresolved. Direction is not represented by the BST category.",
+    "Serve": "Not mapped: short/long service distinction unavailable in the manual label.",
+    "keep": "Unmapped; no automatic equivalence to net shot or drive.",
+    "toss": "Unmapped; no automatic equivalence to lob/lift/clear.",
+    "Top/Bottom": "BST court-side prefix; not equivalent to manual Cross/Straight direction.",
+    "Unknown": "Explicit class index 34 with none/Unknown semantics. Count as mismatch only where a high-confidence manual label specifies a compatible stroke class."
+  },
+  "classification_evaluation": {
+    "confidently_aligned_compatible_events": [
+      10,
+      12,
+      14,
+      18
+    ],
+    "support": 4,
+    "correct": 0,
+    "incorrect": 4,
+    "accuracy": 0.0,
+    "known_class_predictions": 3,
+    "unknown_class_predictions": 1,
+    "bst_classified_coverage": 0.75,
+    "unknown_or_abstention_rate": 0.25,
+    "per_class_support": {
+      "Drop": 3,
+      "Lift": 1
+    },
+    "notes": "Small, provisional sample. Unknown is counted as a mismatch only for M12, whose high-confidence manual label is Straight drop; the explicit Unknown/none class is incompatible with that known annotation. Other Unknown outputs with unclear labels or uncertain event alignment are not automatically scored.",
+    "macro_f1_compatible_manual_categories": 0.0,
+    "per_class_metrics": {
+      "Drop": {
+        "support": 3,
+        "predicted_count": 0,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "Lift": {
+        "support": 1,
+        "predicted_count": 0,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "macro_f1_note": "Computed over the two compatible manual target categories (Drop and Lift); all four predictions were outside those categories, so both class F1 scores are zero.",
+    "input_observation_note": "The four scored cached intervals each report valid_joint_frames == source_frames and valid_shuttle_frames == source_frames. This rules out missing observations in these specific constructed sequences, but does not establish pose or shuttle coordinate accuracy."
+  },
+  "counts": {
+    "provisional_candidate_matches": 23,
+    "manual_events_without_own_candidate_hit_boundary": 4,
+    "confirmed_false_candidate_events": 0,
+    "incorrectly_classified_directly_comparable_events": 4,
+    "correctly_classified_directly_comparable_events": 0,
+    "unknown_predictions": 9,
+    "unmapped_or_alignment_uncertain_unknowns": 8,
+    "insufficient_data_intervals": 3,
+    "events_without_confident_individual_classification": 23
+  },
+  "insufficient_intervals": [
+    {
+      "interval": 5,
+      "frames": [
+        191,
+        237
+      ],
+      "manual_events": [
+        5
+      ],
+      "reason": "Shuttle observation gap of 4 frames; BST interval omitted because the trajectory is discontinuous."
+    },
+    {
+      "interval": 10,
+      "frames": [
+        379,
+        407
+      ],
+      "manual_events": [
+        11
+      ],
+      "reason": "Shuttle observation gap of 3 frames; BST interval omitted because the trajectory is discontinuous."
+    },
+    {
+      "interval": 17,
+      "frames": [
+        641,
+        701
+      ],
+      "manual_events": [
+        19
+      ],
+      "reason": "Shuttle observation gap of 12 frames; BST interval omitted because the trajectory is discontinuous."
+    }
+  ],
+  "recommendation": "Next, manually mark exact racket-contact frames and hitter for the 27 shots, then rebuild hit-to-hit BST sequences offline from cached detections with those boundaries only. This tests segmentation independently before any model or preprocessing changes.",
+  "event_detection_evaluation": {
+    "manual_events": 27,
+    "candidate_boundaries": 23,
+    "plausibly_aligned_candidate_boundaries": 23,
+    "manual_events_without_distinct_candidate_boundary": [
+      9,
+      17,
+      25,
+      26
+    ],
+    "confirmed_false_candidates": 0,
+    "candidate_boundaries_requiring_review": [
+      6,
+      20
+    ],
+    "strict_precision": null,
+    "strict_recall": null,
+    "strict_f1": null,
+    "why_strict_metrics_unavailable": "Manual shot labels have no frame timestamps. Several alignments are based on approximate visual sampling, and candidate false positives cannot be excluded; exact boundary-level TP/FP/FN counts are therefore not established.",
+    "provisional_boundary_recall": 0.851852,
+    "provisional_recall_basis": "23 plausible boundary matches divided by 27 manual events; exploratory only, not a frame-accurate ground-truth metric."
+  },
+  "diagnostics": {
+    "detector_rule": "Hit candidates require opposing median vertical shuttle velocities on either side and both magnitudes at least 3.6 px/frame for this 1280x720 clip; horizontal direction changes are not considered by the current candidate rule. A hand-proximity-minimum fallback exists, but it runs only when fewer than two reversal candidates were found in the entire clip; with 23 reversal candidates it was disabled for demo1.",
+    "interval_rule": "Shot sequences are constructed between adjacent candidate events. The 0.22-second clustering gap is only about 7 frames at 30 FPS and cannot merge contacts separated by the long intervals here; missed interior candidates leave multi-shot sequences.",
+    "estimated_missing_event_window_checks": [
+      {
+        "manual_event": 9,
+        "approx_frame_for_diagnostic_only": 316,
+        "observed_local_vertical_motion_px_per_frame": "about +1.5 before / +7 after near estimate",
+        "interpretation": "Possible sign change but pre-change magnitude below 3.6 threshold; approximate time requires frame review."
+      },
+      {
+        "manual_event": 17,
+        "approx_frame_for_diagnostic_only": 571,
+        "observed_local_vertical_motion_px_per_frame": "about +4.5 before / +9 after near estimate",
+        "interpretation": "No vertical sign reversal at the approximate estimate; contact frame requires review."
+      },
+      {
+        "manual_event": 25,
+        "approx_frame_for_diagnostic_only": 871,
+        "observed_local_vertical_motion_px_per_frame": "about +4.5 before / +9 after near estimate",
+        "interpretation": "No vertical sign reversal at the approximate estimate; contact frame requires review."
+      },
+      {
+        "manual_event": 26,
+        "approx_frame_for_diagnostic_only": 895,
+        "observed_local_vertical_motion_px_per_frame": "about +10 before / +11 after near estimate",
+        "interpretation": "No vertical sign reversal at the approximate estimate; a horizontal/oblique change may be invisible to the current rule; contact frame requires review."
+      }
+    ],
+    "limitations": [
+      "Approximate frame centers are visualization estimates, not labels.",
+      "The detector emits no per-frame rejection trace, so rule failure is inferred by re-evaluating the rule near estimated windows.",
+      "No production correction is justified without precise contact-frame verification."
+    ]
+  },
+  "pipeline_validation": {
+    "input_video": "demo1.mp4",
+    "frame_count": 1039,
+    "fps": 30.0,
+    "resolution": "1280x720",
+    "cache_key": "882c107f645d282a",
+    "cache_loaded_by_local_app": true,
+    "from_cache": true,
+    "detector_rerun": false,
+    "candidate_events_reproduced_identically": true,
+    "intervals_and_predictions_reproduced": true,
+    "cpu_checkpoint_loaded": true,
+    "classifier_error": null,
+    "annotated_output": "outputs/cache/882c107f645d282a/demo1_clean_tracking_and_shots.mp4"
+  },
+  "source_artifacts": {
+    "evaluation_metrics": "outputs/final_demo1_analysis/evaluation_metrics.json",
+    "final_predictions_csv": "outputs/final_demo1_analysis/final_shot_predictions.csv",
+    "manual_alignment_csv": "outputs/diagnostics/demo1_manual_evaluation/bst_manual_alignment.csv",
+    "classification_metrics": "outputs/diagnostics/demo1_manual_evaluation/classification_metrics.json",
+    "tracking_validation": "outputs/diagnostics/lcw2_final_validation.json"
+  },
+  "tracking_validation_lcw2": {
+    "source_frames": 230,
+    "processed_court_frames": 208,
+    "upper_pose_observations": 203,
+    "lower_pose_observations": 203,
+    "pose_observations_per_player_denominator": 208,
+    "accepted_shuttle_positions": 111,
+    "candidate_hit_count": 2,
+    "scope_note": "Separate lcw2.mp4 short clip validation; accepted shuttle positions are coverage counts, not accuracy. Not pooled with demo1 metrics."
+  }
+}

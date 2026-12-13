@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.agents/
+.env
+.env.*
+!.env.example
+
+# Local inputs and generated outputs
+results/
+outputs/
+*.log
+
+# Model weights are intentionally not published
+weights/*
+!weights/.gitkeep
+*.pt
+*.pth
+*.onnx
+videos/*.mp4
+videos/*.mkv
+videos/*.mov
+videos/*.avi
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

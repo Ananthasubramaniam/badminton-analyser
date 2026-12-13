@@ -1,0 +1,68 @@
+{
+  "video": "lcw2.mp4",
+  "source_frames": 230,
+  "processed_court_frames": 208,
+  "player_pose_observations": {
+    "player_1_upper_start": 203,
+    "player_2_lower_start": 203,
+    "each_of": 208
+  },
+  "accepted_shuttle_positions": 111,
+  "body_overlap_rejections": [
+    169,
+    170,
+    171,
+    172,
+    188,
+    189,
+    219
+  ],
+  "candidate_hits": [
+    {
+      "frame": 42,
+      "timestamp_sec": 1.395,
+      "hitter": "lower",
+      "hand_distance_px": 124.81,
+      "evidence": "shuttle_direction_reversal",
+      "score": 3.0,
+      "segment_id": 1
+    },
+    {
+      "frame": 137,
+      "timestamp_sec": 4.552,
+      "hitter": "upper",
+      "hand_distance_px": 134.0,
+      "evidence": "shuttle_direction_reversal",
+      "score": 3.0,
+      "segment_id": 11
+    }
+  ],
+  "shots": [
+    {
+      "index": 1,
+      "timestamp_sec": 1.395,
+      "time_range_sec": [
+        1.395,
+        4.552
+      ],
+      "frame_range": [
+        42,
+        137
+      ],
+      "hitter": "lower",
+      "category": "Unknown",
+      "fine_label": null,
+      "model_confidence": null,
+      "category_confidence": null,
+      "probabilities": null,
+      "source": "insufficient_data",
+      "note": "Shuttle observation gap of 24 frames; BST interval omitted because the trajectory is discontinuous.",
+      "sequence": null
+    }
+  ],
+  "outputs": {
+    "annotated_video": "outputs/cache/3aaed56f9f0a28e1/web_labelled_labelled_shots.mp4",
+    "report": "outputs/cache/3aaed56f9f0a28e1/report.json",
+    "diagnostic_video": "outputs/diagnostics/lcw2_current_tracker_diagnostic.mp4"
+  }
+}

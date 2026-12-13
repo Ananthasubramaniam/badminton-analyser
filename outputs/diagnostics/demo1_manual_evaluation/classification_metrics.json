@@ -1,0 +1,134 @@
+{
+  "video": "demo1.mp4",
+  "source_cache": "outputs/cache/882c107f645d282a",
+  "manual_event_count": 27,
+  "candidate_hit_event_count": 23,
+  "bst_interval_count": 22,
+  "bst_prediction_count": 19,
+  "unknown_prediction_count": 9,
+  "insufficient_data_interval_count": 3,
+  "alignment_method": "Visual contact-sheet inspection at 0.25s sampling. Approximate times and frame windows are estimates, not frame-accurate ground-truth annotations. Existing candidate events were matched by time, visible stroke action and player where possible; intervals were not assigned merely by ordinal number.",
+  "provisional_event_alignment": {
+    "manual_events_with_plausible_candidate_boundary": 23,
+    "manual_events_without_distinct_candidate_boundary": [
+      9,
+      17,
+      25,
+      26
+    ],
+    "terminal_candidate_boundary_without_following_interval": {
+      "manual_event": 27,
+      "candidate": "H23",
+      "frame": 911,
+      "timestamp_sec": 30.333
+    },
+    "candidate_events_confidently_false": 0,
+    "candidate_events_requiring_review": [
+      6,
+      20
+    ],
+    "manual_events_requiring_review": [
+      6,
+      7,
+      9,
+      17,
+      20,
+      25,
+      26,
+      27
+    ],
+    "merged_intervals": {
+      "I08": [
+        8,
+        9
+      ],
+      "I15": [
+        16,
+        17
+      ],
+      "I22": [
+        24,
+        25,
+        26
+      ]
+    },
+    "interpretation": "Tentative visual correspondence; precise manual timestamps were not supplied. No false candidate is called confirmed from sparse visual sampling. Listed shots are enclosed by interval boundaries; the ending manual shot number is the next candidate boundary where present."
+  },
+  "classification_label_policy": {
+    "Drop": "Compatible with manual Straight/Cross drop and Cross slice drop at BST category level. Direction is not represented by the BST category.",
+    "Lift": "Compatible only with manual Straight lift; high lift is left unresolved. Direction is not represented by the BST category.",
+    "Serve": "Not mapped: short/long service distinction unavailable in the manual label.",
+    "keep": "Unmapped; no automatic equivalence to net shot or drive.",
+    "toss": "Unmapped; no automatic equivalence to lob/lift/clear.",
+    "Top/Bottom": "BST court-side prefix; not equivalent to manual Cross/Straight direction.",
+    "Unknown": "Explicit class index 34 with none/Unknown semantics. Count as mismatch only where a high-confidence manual label specifies a compatible stroke class."
+  },
+  "classification_evaluation": {
+    "confidently_aligned_compatible_events": [
+      10,
+      12,
+      14,
+      18
+    ],
+    "support": 4,
+    "correct": 0,
+    "incorrect": 4,
+    "accuracy": 0.0,
+    "known_class_predictions": 3,
+    "unknown_class_predictions": 1,
+    "bst_classified_coverage": 0.75,
+    "unknown_or_abstention_rate": 0.25,
+    "per_class_support": {
+      "Drop": 3,
+      "Lift": 1
+    },
+    "notes": "Small, provisional sample. Unknown is counted as a mismatch only for M12, whose high-confidence manual label is Straight drop; the explicit Unknown/none class is incompatible with that known annotation. Other Unknown outputs with unclear labels or uncertain event alignment are not automatically scored."
+  },
+  "counts": {
+    "provisional_candidate_matches": 23,
+    "manual_events_without_own_candidate_hit_boundary": 4,
+    "confirmed_false_candidate_events": 0,
+    "incorrectly_classified_directly_comparable_events": 4,
+    "correctly_classified_directly_comparable_events": 0,
+    "unknown_predictions": 9,
+    "unmapped_or_alignment_uncertain_unknowns": 8,
+    "insufficient_data_intervals": 3,
+    "events_without_confident_individual_classification": 23
+  },
+  "insufficient_intervals": [
+    {
+      "interval": 5,
+      "frames": [
+        191,
+        237
+      ],
+      "manual_events": [
+        5
+      ],
+      "reason": "Shuttle observation gap of 4 frames; BST interval omitted because the trajectory is discontinuous."
+    },
+    {
+      "interval": 10,
+      "frames": [
+        379,
+        407
+      ],
+      "manual_events": [
+        11
+      ],
+      "reason": "Shuttle observation gap of 3 frames; BST interval omitted because the trajectory is discontinuous."
+    },
+    {
+      "interval": 17,
+      "frames": [
+        641,
+        701
+      ],
+      "manual_events": [
+        19
+      ],
+      "reason": "Shuttle observation gap of 12 frames; BST interval omitted because the trajectory is discontinuous."
+    }
+  ],
+  "recommendation": "Next, manually mark exact racket-contact frames and hitter for the 27 shots, then rebuild hit-to-hit BST sequences offline from cached detections with those boundaries only. This tests segmentation independently before any model or preprocessing changes."
+}
